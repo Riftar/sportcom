@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Sportcom Tennis · Low Poly Practice Court</title>
+  <link rel="stylesheet" href="/src/style.css" />
+</head>
+<body>
+  <div id="app">
+    <canvas id="gl"></canvas>
+
+    <div id="hud">
+      <header class="hud-top">
+        <div class="brand">practice court</div>
+        <div class="notice">Prototype · solo practice · limits in README.md</div>
+      </header>
+
+      <aside class="panel help">
+        <div class="panel-title">controls</div>
+        <div class="help-line"><b>mouse ↔</b> racket left / right</div>
+        <div class="help-line"><b>mouse ↕</b> racket height</div>
+        <div class="help-line"><b>space</b> start / pause</div>
+        <div class="help-line"><b>R</b> reset game</div>
+        <div class="help-dim">ball is served toward you when the next feed is ready</div>
+      </aside>
+
+      <aside class="panel telemetry">
+        <div class="row big"><span class="k">ball speed</span><span class="v"><b id="t-speed">0</b> km/h</span></div>
+        <div class="row"><span class="k">streak</span><span class="v mono" id="t-rally">0</span></div>
+        <div class="row"><span class="k">best streak</span><span class="v mono" id="t-best">0</span></div>
+        <div class="row"><span class="k">hits</span><span class="v mono" id="t-hits">0</span></div>
+        <div class="row"><span class="k">status</span><span class="v" id="t-status">ready</span></div>
+        <div class="help-dim">120 Hz fixed-step target, a label, not a measured rate</div>
+      </aside>
+
+      <div class="controls">
+        <label class="ctl">view
+          <select id="sel-view">
+            <option value="behind" selected>behind</option>
+            <option value="side">side</option>
+          </select>
+        </label>
+        <button id="btn-run" class="btn primary">Start</button>
+        <button id="btn-reset" class="btn">Reset</button>
+      </div>
+
+      <div id="overlay">
+        <div class="overlay-card">
+          <div id="overlay-title">Ready</div>
+          <div id="overlay-sub">Press <b>Space</b> or click Start to practice</div>
+        </div>
+      </div>
+
+      <div id="gl-error" hidden>
+        <div class="overlay-card">
+          <div>WebGL 2 unavailable</div>
+          <div class="overlay-sub">This prototype needs WebGL 2 to render. Try another browser or enable hardware acceleration.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>

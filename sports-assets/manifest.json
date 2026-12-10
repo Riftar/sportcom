@@ -1,0 +1,318 @@
+{
+  "schemaVersion": 1,
+  "status": "cataloged-not-integrated",
+  "license": "MIT",
+  "authorship": "Created by the repository owner, confirmed by the owner.",
+  "assets": [
+    {
+      "path": "archives/baseball-assets.zip",
+      "group": "archives",
+      "bytes": 17319824,
+      "sha256": "f6235dee438ecd955c870ce7de06d0ce0e7c6227fea743a1900642d4a8feb769"
+    },
+    {
+      "path": "archives/sports-assets-with-baseball.zip",
+      "group": "archives",
+      "bytes": 40150462,
+      "sha256": "8253e2b242124cf429ee9d05e25075c3c04576f1f629dc96586a7fa365f57b5c"
+    },
+    {
+      "path": "archives/sports-assets.zip",
+      "group": "archives",
+      "bytes": 22830405,
+      "sha256": "d2d72b75b394e326e2279be403e41be3fb85344918e7673c542c066f9ba17736"
+    },
+    {
+      "path": "badminton-racket.png",
+      "group": "badminton",
+      "bytes": 783041,
+      "sha256": "31a4e2f69c8b3c6739c4d04996a59026b0b5b92d8bb6ab7a9c2da28f1d0fa324",
+      "width": 1199,
+      "height": 1312
+    },
+    {
+      "path": "baseball/backstop.png",
+      "group": "baseball",
+      "bytes": 1585304,
+      "sha256": "320088c1277f77d7f3569671040c6bc78cfbdaf6d391ff097065cc1efbae7672",
+      "width": 1536,
+      "height": 1024
+    },
+    {
+      "path": "baseball/base-bag.png",
+      "group": "baseball",
+      "bytes": 1498775,
+      "sha256": "f295671befffac7769dc32282c3231d1428703b12cbf567e8df53f48d1a5dfa8",
+      "width": 1536,
+      "height": 1024
+    },
+    {
+      "path": "baseball/baseball-bat.png",
+      "group": "baseball",
+      "bytes": 1199211,
+      "sha256": "90ba29313b57e521b528a8d65fc820b2fc02d4c19809b22cc58cb99a378e2d14",
+      "width": 1536,
+      "height": 1024
+    },
+    {
+      "path": "baseball/baseball-field.png",
+      "group": "baseball",
+      "bytes": 1722284,
+      "sha256": "62c3f4908c417e65a35664849f93eb9de54cad46bec22c57390ceabce270d86d",
+      "width": 1536,
+      "height": 1024
+    },
+    {
+      "path": "baseball/baseball.png",
+      "group": "baseball",
+      "bytes": 1422960,
+      "sha256": "40dd5bf99fbf79dc4aa04185302608634881c55710d7df41327683bbdf1340b2",
+      "width": 1536,
+      "height": 1024
+    },
+    {
+      "path": "baseball/batter.png",
+      "group": "baseball",
+      "bytes": 449670,
+      "sha256": "fef8b9d3b3c53660a6af4e6b978371019b69f9b22652409b0ff4b767e21d2adb",
+      "width": 1086,
+      "height": 1448
+    },
+    {
+      "path": "baseball/catcher.png",
+      "group": "baseball",
+      "bytes": 1432606,
+      "sha256": "529c5a952d7803b447fcd98664d9fdc6f95e5559edca849b2e4d4a17c17643ae",
+      "width": 1312,
+      "height": 1199
+    },
+    {
+      "path": "baseball/dugout.png",
+      "group": "baseball",
+      "bytes": 1407071,
+      "sha256": "58a010ab7f2ff5d699b20e23b7931ec7a94f3660b56f6723d49aa594fbf438c3",
+      "width": 1536,
+      "height": 1024
+    },
+    {
+      "path": "baseball/fielders-glove.png",
+      "group": "baseball",
+      "bytes": 1636206,
+      "sha256": "6e77fc6e870af702109540d1a063408399afe46042a4b98f9e7a989e46d7877a",
+      "width": 1312,
+      "height": 1199
+    },
+    {
+      "path": "baseball/foul-pole.png",
+      "group": "baseball",
+      "bytes": 1084969,
+      "sha256": "c5f131f2335b26f59beb232fc777e76f5019bc6378c5cde1da6b6f62b4385da5",
+      "width": 1024,
+      "height": 1536
+    },
+    {
+      "path": "baseball/home-plate.png",
+      "group": "baseball",
+      "bytes": 1201648,
+      "sha256": "4fc26789fc2b802a6c9f8c50d9d4860646221bc940c6b0b5814b24655303e01d",
+      "width": 1536,
+      "height": 1024
+    },
+    {
+      "path": "baseball/image-prompts.txt",
+      "group": "baseball",
+      "bytes": 11456,
+      "sha256": "5b48d6e5722504c26483c997b2a10ff0df1be7058fd99cf24a8e7bd52429cdd2"
+    },
+    {
+      "path": "baseball/outfield-wall.png",
+      "group": "baseball",
+      "bytes": 1161784,
+      "sha256": "a68b1e5455dbc73c3f7d5648d8d28138f3bd608c8fb509f267a0b403530d97c9",
+      "width": 1774,
+      "height": 887
+    },
+    {
+      "path": "baseball/pitcher.png",
+      "group": "baseball",
+      "bytes": 634403,
+      "sha256": "02e24fa6ba9cfc5b08b71af9168237d85acb9289652beef038504b1954a13210",
+      "width": 1159,
+      "height": 1356
+    },
+    {
+      "path": "baseball/pitchers-mound.png",
+      "group": "baseball",
+      "bytes": 1448804,
+      "sha256": "4d27f458996cd3838036fcc3c7360475a0f5b6e85c182fc7b12d18b02970528e",
+      "width": 1536,
+      "height": 1024
+    },
+    {
+      "path": "bench.png",
+      "group": "shared-environment",
+      "bytes": 1564764,
+      "sha256": "f62f4a2539df2f096563fbe246ee86e69d5c63fff30eae607134eef91a3733a6",
+      "width": 1536,
+      "height": 1024
+    },
+    {
+      "path": "field-hockey-ball.png",
+      "group": "field-hockey",
+      "bytes": 1335390,
+      "sha256": "c2319602717c2729952257e9dc31bcd3a7141d02aa8b5a12c351cbdae7a924cd",
+      "width": 1536,
+      "height": 1024
+    },
+    {
+      "path": "field-hockey-stick.png",
+      "group": "field-hockey",
+      "bytes": 1496321,
+      "sha256": "36fc5b5df0b087d7f53d87855e354bbbb670c3edd3a0524a8fa7f2d34c096e51",
+      "width": 1536,
+      "height": 1024
+    },
+    {
+      "path": "floodlight.png",
+      "group": "shared-environment",
+      "bytes": 1273074,
+      "sha256": "d06921c6f5ff69ff0f5094be0cb1fa6c4d2c58893c84f7712b1fd1994c9ce2bd",
+      "width": 1024,
+      "height": 1536
+    },
+    {
+      "path": "golf-ball.png",
+      "group": "golf",
+      "bytes": 1026101,
+      "sha256": "18a3e4f328ee001f7438d68871361d553208030255f96d1f494d3d010a4fb177",
+      "width": 1312,
+      "height": 1199
+    },
+    {
+      "path": "golf-club.png",
+      "group": "golf",
+      "bytes": 1118742,
+      "sha256": "b5dd03b67c0ef18c8b1b6f3e3c905c672c02aacc5c7225a8c3d8243e2d3912a5",
+      "width": 1536,
+      "height": 1024
+    },
+    {
+      "path": "previews/baseball-preview.jpg",
+      "group": "concepts-and-previews",
+      "bytes": 173905,
+      "sha256": "2c77b02e6d0ec25daf5537896a551ef1e12e8cacaad5d5142599e88005a2039b"
+    },
+    {
+      "path": "previews/tennis-characters-equipment-concept.png",
+      "group": "concepts-and-previews",
+      "bytes": 1777750,
+      "sha256": "061f924fe90cd5eedf7645eb56e04659e9ea1b5b50fd2e656edae6792da06582",
+      "width": 1536,
+      "height": 1024
+    },
+    {
+      "path": "previews/tennis-court-concept.png",
+      "group": "concepts-and-previews",
+      "bytes": 1848790,
+      "sha256": "1cfc7451bf78a90a227bc6cd6c4a6604873b9ec3f4ee753a96ff19ddd5776cd5",
+      "width": 1536,
+      "height": 1024
+    },
+    {
+      "path": "shuttlecock.png",
+      "group": "badminton",
+      "bytes": 1443386,
+      "sha256": "bb804afb58869071ccb6b7d90ec96d5e17b6d18d10d4dbf89bb722d5d04d58bb",
+      "width": 1536,
+      "height": 1024
+    },
+    {
+      "path": "squash-ball.png",
+      "group": "squash",
+      "bytes": 1171832,
+      "sha256": "817cae659b44833ac5d6b8920ceb7e54382e215dfbe9bcf13bb2d062c819a009",
+      "width": 1536,
+      "height": 1024
+    },
+    {
+      "path": "squash-racket.png",
+      "group": "squash",
+      "bytes": 962922,
+      "sha256": "5989227c4d077f6fbc5e188f9429a55e2b0f45350fbe1db30627a1657bc311d3",
+      "width": 1199,
+      "height": 1312
+    },
+    {
+      "path": "stands.png",
+      "group": "shared-environment",
+      "bytes": 1639097,
+      "sha256": "42a212d620245ccce0a603105f764be950f88d59e3884a1af4fbc340bdedd591",
+      "width": 1536,
+      "height": 1024
+    },
+    {
+      "path": "table-tennis-ball.png",
+      "group": "table-tennis",
+      "bytes": 1090914,
+      "sha256": "c6c5f85335e66277367ebdf3923019cd99c6be1d6a1b73ef0333809186c1be56",
+      "width": 1536,
+      "height": 1024
+    },
+    {
+      "path": "table-tennis-paddle.png",
+      "group": "table-tennis",
+      "bytes": 1406478,
+      "sha256": "dcdea5283aaa1822838d1b717a38ebae9fca3ce8b21f75910928340b3a7954e6",
+      "width": 1536,
+      "height": 1024
+    },
+    {
+      "path": "tennis-ball.png",
+      "group": "tennis",
+      "bytes": 1492564,
+      "sha256": "102fe1b39c742b43b035bbbf158c0d71d6b036160f0346bab051c227232d9254",
+      "width": 1536,
+      "height": 1024
+    },
+    {
+      "path": "tennis-court.png",
+      "group": "tennis",
+      "bytes": 1412884,
+      "sha256": "de0f21905d61815a098f5938c6e44b426e8f7e866b35673b74db222e4c9efc4c",
+      "width": 1536,
+      "height": 1024
+    },
+    {
+      "path": "tennis-net.png",
+      "group": "tennis",
+      "bytes": 896871,
+      "sha256": "cc32b76f3f394dfae8b67c858319d161878b7af2369fa7700aa6e7be394bed47",
+      "width": 1774,
+      "height": 887
+    },
+    {
+      "path": "tennis-racket.png",
+      "group": "tennis",
+      "bytes": 1557890,
+      "sha256": "be5329c274b750224f2ae3dcb61250a7615e22ab4474208a639421c07d8801b6",
+      "width": 1536,
+      "height": 1024
+    },
+    {
+      "path": "tree.png",
+      "group": "shared-environment",
+      "bytes": 959599,
+      "sha256": "1a11537f4f3fdb7fb4090c876c09f89d927f3171a468bbd91f32c5e8b965ec1d",
+      "width": 1154,
+      "height": 1363
+    },
+    {
+      "path": "umpire-chair.png",
+      "group": "shared-environment",
+      "bytes": 944909,
+      "sha256": "a3eb6ae0e61db62260919e58111a9a8a6cc0969fa68b2aeba9326ca8c436f577",
+      "width": 1086,
+      "height": 1448
+    }
+  ]
+}
